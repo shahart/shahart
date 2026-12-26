@@ -33,7 +33,7 @@ Some static/ pointer pages:
 <p>
 <a href="https://shahart.github.io/puzzles-edu/">Thesis demo</a>
 </br>
-<a href="https://shahart.github.io/lan-drop/">Browser-to-browser file transfer</a>
+<a href="https://lan-drop.lat-shahar.workers.dev/">Browser-to-browser file transfer</a>
 </br>
 <a href="https://shahart.github.io/myquietwave">Android App - Auto listen to radio news</a>
 </br>
